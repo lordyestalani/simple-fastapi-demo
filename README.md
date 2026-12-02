@@ -1,8 +1,6 @@
 # Simple FastAPI Demo
 
-![Python][tech-python] ![FastAPI][tech-fastapi] ![Pydantic][tech-pydantic] ![Uvicorn][tech-uvicorn]
-
-**Interactive API testing** ![Swagger UI][tech-swagger-ui]
+![Python][tech-python] ![FastAPI][tech-fastapi] ![Pydantic][tech-pydantic] ![Uvicorn][tech-uvicorn] ![Swagger UI][tech-swagger-ui]
 
 I built a small to-do API to learn how FastAPI handles requests, validates JSON, and sends responses. I added and tested each route in Swagger UI before moving on to the next one.
 
@@ -19,6 +17,10 @@ python -m venv .venv
 ```
 
 Leave the server running and open [Swagger UI](http://127.0.0.1:8000/docs). Expand a route, click **Try it out**, fill in any requested fields, and click **Execute**.
+
+## How the stack is used
+
+Python and FastAPI implement the to-do routes, Pydantic validates request bodies, and Uvicorn serves the app. Swagger UI is used to send test requests and inspect responses.
 
 ## Endpoints
 
