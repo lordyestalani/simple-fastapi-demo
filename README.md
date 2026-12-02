@@ -2,6 +2,8 @@
 
 ![Python][tech-python] ![FastAPI][tech-fastapi] ![Pydantic][tech-pydantic] ![Uvicorn][tech-uvicorn]
 
+**Interactive API testing** ![Swagger UI][tech-swagger-ui]
+
 I built a small to-do API to learn how FastAPI handles requests, validates JSON, and sends responses. I added and tested each route in Swagger UI before moving on to the next one.
 
 Tasks live in a Python dictionary called `todo_db`, keyed by ID. The tasks and the ID counter reset when the server restarts.
@@ -94,4 +96,5 @@ After I sent `{"done": true}` to PATCH, the task response showed `"done": true`.
 [tech-fastapi]: https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white
 [tech-pydantic]: https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white
 [tech-python]: https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white
+[tech-swagger-ui]: https://img.shields.io/badge/Swagger%20UI-85EA2D?style=flat-square&logo=swagger&logoColor=black
 [tech-uvicorn]: https://img.shields.io/badge/Uvicorn-499848?style=flat-square
