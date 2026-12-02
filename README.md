@@ -1,5 +1,7 @@
 # Simple FastAPI Demo
 
+![Python][tech-python] ![FastAPI][tech-fastapi] ![Pydantic][tech-pydantic] ![Uvicorn][tech-uvicorn]
+
 I built a small to-do API to learn how FastAPI handles requests, validates JSON, and sends responses. I added and tested each route in Swagger UI before moving on to the next one.
 
 Tasks live in a Python dictionary called `todo_db`, keyed by ID. The tasks and the ID counter reset when the server restarts.
@@ -88,3 +90,8 @@ After I sent `{"done": true}` to PATCH, the task response showed `"done": true`.
 - **Python objects and JSON.** My route returns Python data, and FastAPI turns it into a JSON response. For example, Python's `False` appears as `false` in JSON.
 - **IDs and shared state.** The ID counter hands out the next ID, while the dictionary holds the tasks that currently exist. PATCH gets the saved task dictionary and changes its `done` field in place.
 - **Response codes.** I used the response body and status code together to tell whether a request succeeded, failed validation, or referred to a missing task.
+
+[tech-fastapi]: https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white
+[tech-pydantic]: https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white
+[tech-python]: https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white
+[tech-uvicorn]: https://img.shields.io/badge/Uvicorn-499848?style=flat-square
